@@ -14,15 +14,17 @@ https://foundation.app/blog/artists-crypto-primer
 
 # What the Heck Is Crypto art?
 
+CryptoArt are rare digital artworks associated with tokens that exist on the blockchain. 
+
 https://medium.com/swlh/what-the-heck-is-cryptoart-41f8af965e92
 
 https://dclblogger.com/what-is-crypto-art-or-nft-art-and-why-is-it-blowing-up/
 
-# How to get Wallet?
+# How to get wallet?
 
-Get a metamask extension for your browser. There are other options but this most used one.
+Get a Metamask extension for your browser. There are other options but this most used one.
 
-# How do I Mint?
+# How do I mint?
 
 PERMISSIONLESS MINTING
 
@@ -46,7 +48,7 @@ CURATED PLATFORMS (other blockchains)
 
 https://viv3.com/
 
-# How do I Promote Myself?
+# How do I promote myself?
 
 twitter
 
