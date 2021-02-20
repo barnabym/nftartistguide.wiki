@@ -12,7 +12,7 @@ https://cdn.discordapp.com/attachments/759092345562988566/759092409426116658/NFT
 
 https://foundation.app/blog/artists-crypto-primer
 
-# What the Heck Is Crypto art?
+# What is CryptoArt?
 
 CryptoArt are rare digital artworks associated with tokens that exist on the blockchain. 
 
